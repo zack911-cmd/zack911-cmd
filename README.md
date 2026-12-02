@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Zack
 
-<!--
-**zack911-cmd/zack911-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student and aspiring penetration tester. I build offensive-security tooling and document what I learn along the way.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Obscurum**: a local-first, AI-assisted penetration testing desktop app. Your data and tooling stay on your machine. *(Source is currently private; demo and write-up coming.)*
+- **Aegis**: a local-first, evidence-first personal security assistant with voice and text interfaces.
+
+## What I'm studying
+
+Networking fundamentals, Linux, web application security, Active Directory, and privilege escalation. I document labs and write-ups as I go.
+
+## Ethics
+
+I only test systems I own or have explicit written permission to test.
